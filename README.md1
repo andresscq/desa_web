@@ -1,0 +1,16 @@
+Trabajo en clase sobre Posts con Custom Hooks
+Reflexión del trabajo realizado
+
+En este proyecto se implementaron dos custom hooks: useFetch y usePosts, cuyo propósito fue encapsular la lógica repetitiva relacionada con las llamadas a la API y mejorar la organización general del código.
+
+Lo aprendido:
+
+Reutilización de lógica: Al mover la lógica a hooks personalizados, se evita repetir código dentro de los componentes.
+
+Responsabilidades claras: Los componentes se enfocan únicamente en mostrar la información, mientras que los hooks se encargan de obtener y gestionar los datos.
+
+Mayor escalabilidad: Esta estructura permite incorporar nuevas funciones (como manejo de comentarios o usuarios) sin afectar la arquitectura base.
+
+Buenas prácticas: Se aplicó el principio DRY (Don't Repeat Yourself), logrando un código más limpio y fácil de entender.
+
+En resumen, el uso de custom hooks ofrece mayor claridad, mantenibilidad y flexibilidad en el desarrollo con React, y contribuye a mejorar nuestras habilidades para la carrera de Desarrollo de Software.
